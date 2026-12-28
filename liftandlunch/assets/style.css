@@ -1,0 +1,38 @@
+/* The pages of Lift & Lunch. Same colours as the app, light and dark. */
+:root{--sage:#1B7540;--deep:#12291C;--bone:#F6F8F4;--card:#fff;--text:#2A332D;--muted:#5C6B61;--line:rgba(18,41,28,.1);--on:#fff}
+@media (prefers-color-scheme:dark){:root{--sage:#4CC57C;--deep:#E9F3EC;--bone:#0C120E;--card:#161E19;--text:#C9D6CD;--muted:#93A399;--line:rgba(233,243,236,.12);--on:#0C120E}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--text);background:var(--bone);line-height:1.6}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+a{color:var(--sage)}
+header{border-bottom:1px solid var(--line)}
+.nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px;padding-top:14px;padding-bottom:14px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.1rem;text-decoration:none;color:var(--deep)}
+.brand img{width:32px;height:32px;border-radius:8px}
+.nav div a{margin-left:18px;font-size:.95rem;color:var(--muted);text-decoration:none}
+.nav div a:first-child{margin-left:0}
+.nav div a:hover,footer a:hover{color:var(--sage)}
+h1,h2,h3{color:var(--deep);line-height:1.2;text-wrap:balance}
+.hero{text-align:center;padding:64px 0 24px}
+.hero h1{font-size:clamp(2.1rem,6vw,3.4rem);letter-spacing:-.02em;margin-bottom:16px}
+.hero p{font-size:1.2rem;max-width:36em;margin:0 auto 24px;color:var(--muted)}
+.soon{display:inline-block;background:var(--sage);color:var(--on);font-weight:600;padding:12px 24px;border-radius:14px}
+.phones{display:flex;justify-content:center;gap:24px;padding:32px 0 56px}
+.phones img{width:min(30%,260px);height:auto;border-radius:30px;border:1px solid var(--line);box-shadow:0 14px 40px rgba(18,41,28,.14)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;padding:8px 0 56px}
+.card{background:var(--card);border-radius:20px;padding:26px;border:1px solid var(--line)}
+.card h2{font-size:1.25rem;margin-bottom:12px}
+.card ul{padding-left:18px}
+.card li{margin-bottom:8px}
+.note{text-align:center;color:var(--muted);font-size:.95rem;max-width:44em;margin:0 auto;padding-bottom:56px}
+article{max-width:720px;margin:0 auto;padding:48px 24px 72px}
+article h1{font-size:2rem;letter-spacing:-.01em;margin-bottom:8px}
+article h2{font-size:1.25rem;margin:32px 0 10px}
+article p,article li{margin-bottom:12px}
+article ul{padding-left:22px}
+.updated,.lead{color:var(--muted);margin-bottom:28px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 24px 8px;margin:20px 0}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.92rem;text-align:center}
+footer a{color:var(--muted);margin:0 10px;text-decoration:none;display:inline-block}
+footer div div{margin-top:8px}
+@media (max-width:560px){.phones{gap:10px}.phones img{border-radius:16px}.hero{padding-top:44px}}

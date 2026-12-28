@@ -24,9 +24,15 @@ marketing catalog.
 | Work Calendar — Terms | `/work-calendar-terms/` |
 | Acerinox — Privacy | `/acerinox-privacy/` |
 | Acerinox — Terms | `/acerinox-terms/` |
+| Lift & Lunch — Home | `/liftandlunch/` (Spanish), `/liftandlunch/en` |
+| Lift & Lunch — Privacy | `/liftandlunch/privacidad`, `/liftandlunch/privacy` |
+| Lift & Lunch — Terms | `/liftandlunch/terminos`, `/liftandlunch/terms` |
+| Lift & Lunch — Support | `/liftandlunch/soporte`, `/liftandlunch/support` |
 
-The two app privacy/terms pairs are linked from inside the apps themselves, so
-they must keep their current URLs.
+These pages are linked from inside the apps themselves and from the App Store,
+so they must keep their current URLs. The ones of Lift & Lunch are plain HTML in
+`liftandlunch/`, copied from `web/` in the repository of the app: change them
+there first.
 
 ---
 
@@ -58,6 +64,7 @@ navbar, footer and social links.
 │   ├── 404.html
 │   ├── work-calendar-privacy.md / work-calendar-terms.md
 │   └── acerinox-privacy.md / acerinox-terms.md
+├── liftandlunch/         # Pages of Lift & Lunch, plain HTML
 ├── _includes/            # landing, navbar, footer, head, social, analytics
 ├── _layouts/             # default.html, page.html
 ├── _sass/                # portfolYOU-derived styles (base, navbar, footer, themes)
